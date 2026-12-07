@@ -1,0 +1,13 @@
+streamlit>=1.50
+requests
+beautifulsoup4
+pandas
+numpy
+scikit-learn
+spacy>=3.7
+transformers
+torch
+sentence-transformers
+lime
+shap
+pytest

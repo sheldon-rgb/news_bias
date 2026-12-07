@@ -1,0 +1,9 @@
+streamlit>=1.50
+requests
+beautifulsoup4
+pandas
+numpy
+scikit-learn
+spacy>=3.7
+lime
+pytest
