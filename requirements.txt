@@ -4,6 +4,6 @@ beautifulsoup4
 pandas
 numpy
 scikit-learn
-spacy>=3.7
+spacy>=3.8,<3.9
 lime
-en_core_web_sm @ https://huggingface.co/spacy/en_core_web_sm/resolve/main/en_core_web_sm-any-py3-none-any.whl
+en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
