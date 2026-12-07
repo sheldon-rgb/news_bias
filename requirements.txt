@@ -5,9 +5,5 @@ pandas
 numpy
 scikit-learn
 spacy>=3.7
-transformers
-torch
-sentence-transformers
 lime
-shap
-pytest
+en_core_web_sm @ https://huggingface.co/spacy/en_core_web_sm/resolve/main/en_core_web_sm-any-py3-none-any.whl
